@@ -1,0 +1,27 @@
+# virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# build artifacts
+dist/
+build/
+*.egg-info/
+
+# testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ruff
+.ruff_cache/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/settings.json
